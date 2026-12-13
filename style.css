@@ -1,0 +1,50 @@
+/* Archivo style.css - estilo simple */
+body{
+    font-family:Segoe UI,Arial;
+    
+    color:#e6eef8;margin:0;padding:0
+}
+header{
+    
+    padding:18px;border-bottom:1px solid rgba(255,255,255,0.03)
+}
+.brand h1{
+    margin:0;font-size:20px
+}
+nav a{
+    color:#90cdf4;
+    text-decoration:none;
+    margin:0 8px;font-size:14px
+}
+main{
+    padding:28px
+}
+.intro{
+    max-width:900px;
+    margin:20px auto;
+    text-align:center}
+.character{
+    width:120px;
+    height:120px;
+    margin:20px auto;
+    
+    border-radius:16px;
+    animation:float 3s ease-in-out infinite}
+@keyframes float{
+    0%{transform:translateY(0)
+    }
+    50%{transform:translateY(-8px)
+    }
+    100%{transform:translateY(0)}
+}
+.scenario{
+    max-width:900px;
+    margin:20px auto;
+    padding:18px;
+    background:rgba(255,255,255,0.02);border-radius:12px
+}
+button{
+    padding:10px 12px;
+    border-radius:8px;border:none;
+    background: rgba(6, 88, 40, 0.678);
+    color:#04203a;cursor:pointer}

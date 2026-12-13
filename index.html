@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Destiny - Toma de Decisiones</title>
+
+  <!-- Estilos principales -->
+  <link rel="stylesheet" href="estilos_general.css">
+
+  <!-- Script del menú -->
+  <script defer>
+    document.addEventListener("DOMContentLoaded", () => {
+        const toggle = document.getElementById("menu-toggle");
+        const menu = document.getElementById("menu");
+
+        toggle.addEventListener("click", () => {
+            menu.classList.toggle("menu-open");
+        });
+
+        // Cerrar el menú después de hacer clic en una opción
+        document.querySelectorAll("#menu a").forEach(link => {
+            link.addEventListener("click", () => {
+                menu.classList.remove("menu-open");
+            });
+        });
+    });
+  </script>
+
+  <style>
+    
+/* ================= NAV ================= */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 25px;
+    background: rgba(0, 0, 0, 0.45);
+    backdrop-filter: blur(6px);
+}
+
+.logo {
+    font-size: 1.8rem;
+    color: white;
+}
+
+/* BOTÓN HAMBURGUESA */
+.menu-toggle {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+}
+
+.menu-toggle .bar {
+    width: 28px;
+    height: 3px;
+    background: white;
+    transition: 0.4s;
+}
+
+/* MENÚ VERTICAL OCULTO */
+.menu {
+    position: absolute;
+    top: 70px;
+    right: 20px;
+    background: rgba(6, 88, 40, 0.678);
+    backdrop-filter: blur(7px);
+    padding: 20px 25px;
+    border-radius: 12px;
+    list-style: none;
+    display: none;
+    flex-direction: column;
+    gap: 18px;
+    min-width: 180px;
+    text-align: right;
+}
+
+.menu a {
+    color: white;
+    font-size: 1.1rem;
+    text-decoration: none;
+}
+
+.menu-open {
+    display: flex !important;
+}
+
+  </style>
+</head>
+
+<body style="background-color: rgba(6, 88, 40, 0.678);">
+
+<header>
+    <nav>
+        <div class="logo">Destiny</div>
+
+        <!-- Botón hamburguesa -->
+        <div class="menu-toggle" id="menu-toggle">
+          <div class="bar"></div>
+          <div class="bar"></div>
+          <div class="bar"></div>
+        </div>
+
+        <!-- Menú desplegable -->
+        <ul class="menu" id="menu">
+          <li><a href="index.html" class="active">Inicio</a></li>
+          <li><a href="etica.html">Ética</a></li>
+          <li><a href="economia.html">Economía</a></li>
+          <li><a href="historia.html">Historia</a></li>
+          <li><a href="progreso.php">Progreso</a></li>
+          <li><a href="index2.php">Reportes</a></li>
+          <li><a href="logout.php" style="color:#ff8a8a">Cerrar sesión</a></li>
+        </ul>
+    </nav>
+</header>
+
+<center>
+  <main>
+
+    <div class="absolute">
+      <section class="intro">
+      <h1>Explora tu futuro</h1>
+      
+      <h4>
+        En Destiny podrás tomar decisiones en distintos contextos —éticos, económicos e históricos— 
+        y observar las consecuencias de tus elecciones.
+<br><br>
+      <div class="character"></div>
+      <p><a href="login.php">Inicia Sesión</a> para guardar tu progreso permanente.</p>
+      </h4>
+    </section>
+
+    <video autoplay loop muted playsinline src="inicio_destiny.mp4">
+        Tu navegador no soporta video HTML5.
+    </video>
+    </div>
+
+  </main>
+</center>
+
+</body>
+</html>
